@@ -2,6 +2,10 @@
 
 The existing single-screen Streamlit application retains the uploaded Erangel map, draggable/resizable safe-zone overlay, team marker, squad and movement controls, route alternatives, and strategy panel.
 
+## 📸 Project Outputs
+
+[View Project Output Screenshots and Report (PDF)](BGMI_Zone_Rotation_Predictor_Project_Outputs_Trimmed.pdf)
+
 ## Historical source and limits
 
 The upstream repository README reports six real PUBG Erangel matches and separately describes synthetic augmentation. This application reads only the raw five-column zone_data.csv; it does not use the synthetic rows or the upstream trained model. The source says PUBG, but platform, match dates, tournament provenance, and CSV license are not stated. This is not verified BGMI data. See the [source repository](https://github.com/furkanalialtuntas/pubg-safe-zone-predictor) and [source CSV](https://raw.githubusercontent.com/furkanalialtuntas/pubg-safe-zone-predictor/main/zone_data.csv).
