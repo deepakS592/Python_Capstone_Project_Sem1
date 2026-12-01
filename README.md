@@ -6,6 +6,46 @@ The existing single-screen Streamlit application retains the uploaded Erangel ma
 
 [View Project Output Screenshots and Report (PDF)](BGMI_Zone_Rotation_Predictor_Project_Outputs_Trimmed.pdf)
 
+---
+
+## 📸 Project Screenshots
+
+### 1. BGMI Zone Rotation Dashboard
+<p align="center">
+  <img src="bgmi-dashboard.png" width="95%" alt="BGMI Rotation Dashboard">
+</p>
+
+### 2. Erangel Safe-Zone and Route Visualization
+<p align="center">
+  <img src="bgmi-erangel-zone-route.png" width="95%" alt="Erangel Zone and Route">
+</p>
+
+### 3. Rotation Strategy Recommendation
+<p align="center">
+  <img src="bgmi-rotation-strategy-output.png" width="95%" alt="Rotation Strategy Output">
+</p>
+
+---
+
+## 🏗️ System Architecture and Workflow
+
+### 4. System Architecture
+<p align="center">
+  <img src="bgmi-system-architecture.png" width="90%" alt="System Architecture">
+</p>
+
+### 5. Data Preparation and Evaluation Flow
+<p align="center">
+  <img src="bgmi-data-preparation-flow.png" width="90%" alt="Data Preparation Flow">
+</p>
+
+### 6. Historical Zone Matching and Route Planning
+<p align="center">
+  <img src="bgmi-zone-matching-flow.png" width="90%" alt="Zone Matching Flow">
+</p>
+
+---
+
 ## Historical source and limits
 
 The upstream repository README reports six real PUBG Erangel matches and separately describes synthetic augmentation. This application reads only the raw five-column zone_data.csv; it does not use the synthetic rows or the upstream trained model. The source says PUBG, but platform, match dates, tournament provenance, and CSV license are not stated. This is not verified BGMI data. See the [source repository](https://github.com/furkanalialtuntas/pubg-safe-zone-predictor) and [source CSV](https://raw.githubusercontent.com/furkanalialtuntas/pubg-safe-zone-predictor/main/zone_data.csv).
